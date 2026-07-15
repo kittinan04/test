@@ -1,0 +1,50 @@
+/*หัว*/
+header{
+    text-align: center;
+    font-family:"Kanit" ,sans-serif;
+    font-style: italic;
+    padding: 30px;
+    background:linear-gradient(90deg,#5B21B6,#7C3AED,#06B6D4);
+}
+
+/*หัวบุ่มกด*/
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#fff;
+    padding:15px 60px;
+    position:relative;
+}
+
+.logo img{
+    width:140px;
+}
+
+.menu{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+
+    display:flex;
+    gap:50px;
+    list-style:none;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#222;
+    font-size:18px;
+    font-weight:600;
+}
+
+.menu a:hover{
+    color:#D4AF37;
+}
+/*ช้างใน*/
+body{
+ margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #121212;
+    color: #FFFFFF;
+}
